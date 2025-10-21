@@ -5,6 +5,9 @@ import Col from 'react-bootstrap/Col';
 import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 import { Link } from 'react-router';
+import AnjaliImg from '../assets/Anjali.avif';
+import VivekImg from '../assets/vivek-sharma.jpg';
+import RohitImg from '../assets/Rohit.jpg';
 
 
 
@@ -19,7 +22,7 @@ function Landingpage() {
                 <Row>
                     <Col>
                         <Card className='Card'>
-                            <Card.Img className='DR-img' variant="top" src="public/Anjali.avif" />
+                            <Card.Img className='DR-img' variant="top" src={AnjaliImg} />
                             <Card.Body className='text-center'>
                                 <Card.Title>Dr. Anjali</Card.Title>
                                 <Card.Text>
@@ -33,7 +36,7 @@ function Landingpage() {
 
                     <Col>
                         <Card className='Card'>
-                            <Card.Img className='DR-img' variant="top" src="public/vivek-sharma.jpg" />
+                            <Card.Img className='DR-img' variant="top" src={VivekImg} />
                             <Card.Body className='text-center' style={{ minHeight: '150px' }}>  {/* Added minHeight */}
                                 <Card.Title>Dr. Vivek</Card.Title>
                                 <Card.Text>
@@ -49,7 +52,7 @@ function Landingpage() {
 
                     <Col>
                         <Card className='Card'>
-                            <Card.Img className='DR-img' variant="top" src="public/Rohit.jpg" />
+                            <Card.Img className='DR-img' variant="top" src={RohitImg} />
                             <Card.Body className='text-center'>
                                 <Card.Title>Dr. Rohit</Card.Title>
                                 <Card.Text>
